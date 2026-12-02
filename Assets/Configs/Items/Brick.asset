@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ecffd053fcf245240b145c3cdd9bc208, type: 3}
+  m_Name: Brick
+  m_EditorClassIdentifier: ItemsSystem.Runtime::DevordStudio.ItemsSystem.ItemConfig
+  <Id>k__BackingField: dd7170e5-9b71-4100-bf2b-4d5428627771
+  <Info>k__BackingField:
+    <Name>k__BackingField: Brick
+    <Description>k__BackingField: 'Just a brick. Has no modules: it can only be picked
+      up, carried and dropped.'
+    <Icon>k__BackingField: {fileID: 21300000, guid: 8b4626d62bce07540aab6a4cd2d047d1, type: 3}
+  <Inventory>k__BackingField:
+    <IsStackable>k__BackingField: 0
+  <WorldView>k__BackingField:
+    <PickupPrefab>k__BackingField: {fileID: 7693098476282299266, guid: b0f7a45b2abe49446b8914db3d5751ba, type: 3}
+  <HandView>k__BackingField:
+    <HeldPrefab>k__BackingField: {fileID: 1349905426666994552, guid: e212d0479e897d94ea3156b39068f832, type: 3}
+    <TransformInHand>k__BackingField:
+      <LocalPosition>k__BackingField: {x: 0, y: 0, z: 0.05}
+      <LocalRotation>k__BackingField: {x: 0, y: -20, z: 0}
+      <LocalScale>k__BackingField: {x: 1, y: 1, z: 1}

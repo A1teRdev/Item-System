@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ecffd053fcf245240b145c3cdd9bc208, type: 3}
+  m_Name: PaintGun
+  m_EditorClassIdentifier: ItemsSystem.Runtime::DevordStudio.ItemsSystem.ItemConfig
+  <Id>k__BackingField: bb5dddf3-e434-4730-ba59-e39a0be58a77
+  <Info>k__BackingField:
+    <Name>k__BackingField: Paint Gun
+    <Description>k__BackingField: Shoots paint balls of random colors. Leaves paint
+      splats on surfaces.
+    <Icon>k__BackingField: {fileID: 21300000, guid: a107cfd9506f69240bce7cd82317ebf5, type: 3}
+  <Inventory>k__BackingField:
+    <IsStackable>k__BackingField: 0
+  <WorldView>k__BackingField:
+    <PickupPrefab>k__BackingField: {fileID: 168072787252639899, guid: 259deacb16f782a4dac8f3b89d857c4e, type: 3}
+  <HandView>k__BackingField:
+    <HeldPrefab>k__BackingField: {fileID: 6046854143919862229, guid: 5adeb8fa9c2a37349b911b38cc4bc5a6, type: 3}
+    <TransformInHand>k__BackingField:
+      <LocalPosition>k__BackingField: {x: 0, y: 0, z: 0}
+      <LocalRotation>k__BackingField: {x: 0, y: 0, z: 0}
+      <LocalScale>k__BackingField: {x: 1, y: 1, z: 1}
