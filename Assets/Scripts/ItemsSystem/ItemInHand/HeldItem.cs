@@ -27,9 +27,9 @@ namespace Altr.ItemsSystem
         public bool IsCurrent { get; private set; }
         public bool CanAttack => _attackModules.Count > 0;
 
-        public event Action OnShown;
-        public event Action OnHidden;
-        public event Action<bool> OnBusyStateChanged;
+        public event Action Shown;
+        public event Action Hidden;
+        public event Action<bool> BusyStateChanged;
         public event Action HoldStarted;
         public event Action<float> HoldProgressChanged;
         public event Action HoldFinished;
@@ -51,7 +51,7 @@ namespace Altr.ItemsSystem
         {
             IsCurrent = true;
             SetModelActive(true);
-            OnShown?.Invoke();
+            Shown?.Invoke();
         }
 
         internal void Hide()
@@ -61,7 +61,7 @@ namespace Altr.ItemsSystem
 
             IsCurrent = false;
             SetModelActive(false);
-            OnHidden?.Invoke();
+            Hidden?.Invoke();
         }
 
         internal bool InteractPressed()
@@ -119,7 +119,7 @@ namespace Altr.ItemsSystem
                 return;
 
             IsBusy = value;
-            OnBusyStateChanged?.Invoke(value);
+            BusyStateChanged?.Invoke(value);
         }
 
         internal void RaiseHoldStarted() => HoldStarted?.Invoke();

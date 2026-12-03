@@ -15,12 +15,12 @@ namespace Altr.ItemsSystem
             Count = count;
         }
 
-        public void AddCount(int value)
+        internal void AddCount(int value)
         {
             Count += Mathf.Max(0, value);
         }
 
-        public void RemoveCount(int value)
+        internal void RemoveCount(int value)
         {
             Count -= Mathf.Clamp(value, 0, Count);
         }

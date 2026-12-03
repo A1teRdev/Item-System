@@ -11,7 +11,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: ecffd053fcf245240b145c3cdd9bc208, type: 3}
   m_Name: PaintGun
-  m_EditorClassIdentifier: ItemsSystem.Runtime::DevordStudio.ItemsSystem.ItemConfig
+  m_EditorClassIdentifier: ItemsSystem.Runtime::Altr.ItemsSystem.ItemConfig
   <Id>k__BackingField: bb5dddf3-e434-4730-ba59-e39a0be58a77
   <Info>k__BackingField:
     <Name>k__BackingField: Paint Gun

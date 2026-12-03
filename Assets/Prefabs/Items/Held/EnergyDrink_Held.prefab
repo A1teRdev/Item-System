@@ -45,7 +45,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 0cd4da740e41b1441bc1efb78e3b0018, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: ItemsSystem.Runtime::DevordStudio.ItemsSystem.HeldItem
+  m_EditorClassIdentifier: ItemsSystem.Runtime::Altr.ItemsSystem.HeldItem
   _model: {fileID: 5110879298673981686}
   _interactionModules:
   - {fileID: 2787191922397981176}
@@ -61,7 +61,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: e9bd34b5628003f44ae9ad15ce799ea0, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: ItemsSystem.Demo::DevordStudio.ItemsSystem.Demo.EnergyDrinkModule
+  m_EditorClassIdentifier: ItemsSystem.Demo::Altr.ItemsSystem.Demo.EnergyDrinkModule
   _effect: {fileID: 11400000, guid: 8bdff997c0d3505498d89ff0ff47970a, type: 2}
   _drinkDuration: 1.5
 --- !u!1 &1335265177703447174

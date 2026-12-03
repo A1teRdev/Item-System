@@ -15,22 +15,20 @@ namespace Altr.ItemsSystem
 
         public bool TryPickUp(WorldPickupItem item, in DropPlacement replacedItemPlacement)
         {
-            if (item == null || item.Config == null || _selection.IsLocked)
+            if (item == null || item.Config == null || item.Amount <= 0 || _selection.IsLocked)
                 return false;
+
+            bool isStackable = item.Config.Inventory.IsStackable;
+
+            if (isStackable && _inventory.Contains(item.Config))
+                return item.TryPickUp(_inventory);
 
             ItemSlot target = _selection.Current;
 
-            if (target == null)
-            {
-                if (item.TryPickUp(_inventory))
-                    return true;
+            if (!_inventory.OwnsSlot(target) || (!isStackable && item.Amount > 1))
+                return false;
 
-                target = _inventory.Slots[0];
-            }
-
-            bool stacksIntoExisting = item.Config.Inventory.IsStackable && _inventory.Contains(item.Config);
-
-            if (!target.IsEmpty && !stacksIntoExisting && !TryDrop(target, replacedItemPlacement))
+            if (!target.IsEmpty && !TryDrop(target, replacedItemPlacement))
                 return false;
 
             return item.TryPickUp(_inventory, target.SlotId);
@@ -46,7 +44,7 @@ namespace Altr.ItemsSystem
 
         private bool TryDrop(ItemSlot slot, in DropPlacement placement)
         {
-            if (slot == null || slot.IsEmpty)
+            if (!_inventory.OwnsSlot(slot) || slot.IsEmpty)
                 return false;
 
             if (_factory.Spawn(slot.Item.Config, slot.Item.Count, placement) == null)

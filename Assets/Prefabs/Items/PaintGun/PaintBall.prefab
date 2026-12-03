@@ -152,6 +152,6 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: fe0d1643bcfbc3e47bf7c07818af7065, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: ItemsSystem.Demo::DevordStudio.ItemsSystem.Demo.PaintBallProjectile
+  m_EditorClassIdentifier: ItemsSystem.Demo::Altr.ItemsSystem.Demo.PaintBallProjectile
   _renderer: {fileID: 9083051380885330225}
   _maxLifetime: 5

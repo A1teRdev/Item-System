@@ -16,7 +16,7 @@ namespace Altr.ItemsSystem
         public HoldProcess(HeldItem owner)
         {
             _owner = owner;
-            _owner.OnHidden += Cancel;
+            _owner.Hidden += Cancel;
         }
 
         public void Start(float duration, Action onComplete, Action onFinished = null)
@@ -32,7 +32,7 @@ namespace Altr.ItemsSystem
 
         public void Dispose()
         {
-            _owner.OnHidden -= Cancel;
+            _owner.Hidden -= Cancel;
             Cancel();
         }
 

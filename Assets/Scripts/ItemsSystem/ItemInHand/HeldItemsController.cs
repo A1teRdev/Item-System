@@ -41,7 +41,7 @@ namespace Altr.ItemsSystem
                 _selection.CurrentChanged -= OnCurrentSlotChanged;
 
             if (CurrentItem != null)
-                CurrentItem.OnBusyStateChanged -= OnCurrentItemBusyChanged;
+                CurrentItem.BusyStateChanged -= OnCurrentItemBusyChanged;
         }
 
         private void OnSlotChanged(ItemSlot slot)
@@ -107,7 +107,7 @@ namespace Altr.ItemsSystem
 
             if (CurrentItem != null)
             {
-                CurrentItem.OnBusyStateChanged -= OnCurrentItemBusyChanged;
+                CurrentItem.BusyStateChanged -= OnCurrentItemBusyChanged;
                 CurrentItem.Hide();
             }
 
@@ -115,7 +115,7 @@ namespace Altr.ItemsSystem
 
             if (CurrentItem != null)
             {
-                CurrentItem.OnBusyStateChanged += OnCurrentItemBusyChanged;
+                CurrentItem.BusyStateChanged += OnCurrentItemBusyChanged;
                 CurrentItem.Show();
             }
 

@@ -382,7 +382,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 0cd4da740e41b1441bc1efb78e3b0018, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: ItemsSystem.Runtime::DevordStudio.ItemsSystem.HeldItem
+  m_EditorClassIdentifier: ItemsSystem.Runtime::Altr.ItemsSystem.HeldItem
   _model: {fileID: 5261273251813598025}
   _interactionModules: []
   _attackModules:
@@ -398,7 +398,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 2f381ed1134822345b1bb12622dc30e1, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: ItemsSystem.Demo::DevordStudio.ItemsSystem.Demo.PaintGunModule
+  m_EditorClassIdentifier: ItemsSystem.Demo::Altr.ItemsSystem.Demo.PaintGunModule
   _muzzle: {fileID: 4978902746313800327}
   _projectilePrefab: {fileID: 1186327750017494755, guid: bbbf6fe038686ff40b4a8060c67d3723, type: 3}
   _splatPrefab: {fileID: 8642101331881851131, guid: 9b67ae22ebd0bf047bfde45fe3acfbab, type: 3}

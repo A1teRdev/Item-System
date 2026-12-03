@@ -73,7 +73,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 0b48cbdd6eff7b3489aa30262c2e1663, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: ItemsSystem.Runtime::DevordStudio.ItemsSystem.WorldPickupItem
+  m_EditorClassIdentifier: ItemsSystem.Runtime::Altr.ItemsSystem.WorldPickupItem
   _config: {fileID: 11400000, guid: 189f6bd678ac53346b0f2ea6e4e4c327, type: 2}
   _amount: 1
 --- !u!1 &2669293261390386892

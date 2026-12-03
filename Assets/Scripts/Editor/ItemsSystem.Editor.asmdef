@@ -2,6 +2,7 @@
     "name": "ItemsSystem.Editor",
     "rootNamespace": "Altr.ItemsSystem.Editor",
     "references": [
+        "ItemsSystem.Runtime",
         "NaughtyAttributes.Core",
         "NaughtyAttributes.Editor"
     ],

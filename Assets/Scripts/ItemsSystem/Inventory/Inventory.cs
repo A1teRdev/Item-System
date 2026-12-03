@@ -24,6 +24,8 @@ namespace Altr.ItemsSystem
 
         public ItemSlot GetSlot(int slotId) => _slots.Find(s => s.SlotId == slotId);
 
+        internal bool OwnsSlot(ItemSlot slot) => _slots.Contains(slot);
+
         public int GetCount(ItemConfig config)
         {
             if (config == null)
@@ -79,7 +81,7 @@ namespace Altr.ItemsSystem
 
         public bool RemoveFromSlot(ItemSlot slot, int count = 1)
         {
-            if (slot == null || slot.IsEmpty || count <= 0)
+            if (!OwnsSlot(slot) || slot.IsEmpty || count <= 0)
                 return false;
 
             slot.Item.RemoveCount(count);
@@ -93,7 +95,7 @@ namespace Altr.ItemsSystem
 
         public bool ClearSlot(ItemSlot slot)
         {
-            if (slot == null || slot.IsEmpty)
+            if (!OwnsSlot(slot) || slot.IsEmpty)
                 return false;
 
             slot.Clear();
@@ -101,7 +103,7 @@ namespace Altr.ItemsSystem
             return true;
         }
 
-        public bool Restore(int slotId, ItemConfig config, int count)
+        internal bool Restore(int slotId, ItemConfig config, int count)
         {
             ItemSlot slot = GetSlot(slotId);
 

@@ -102,6 +102,6 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 5974b2a16479ac843a8650b6467d5e99, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: ItemsSystem.Demo::DevordStudio.ItemsSystem.Demo.PaintSplat
+  m_EditorClassIdentifier: ItemsSystem.Demo::Altr.ItemsSystem.Demo.PaintSplat
   _renderer: {fileID: 100161613834662826}
   _surfaceOffset: 0.005

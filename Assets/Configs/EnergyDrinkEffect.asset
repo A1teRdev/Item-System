@@ -11,6 +11,6 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 5ffb76d59e77c37428343319c216570e, type: 3}
   m_Name: EnergyDrinkEffect
-  m_EditorClassIdentifier: ItemsSystem.Demo::DevordStudio.ItemsSystem.Demo.EnergyDrinkConfig
+  m_EditorClassIdentifier: ItemsSystem.Demo::Altr.ItemsSystem.Demo.EnergyDrinkConfig
   <SpeedMultiplier>k__BackingField: 1.8
   <Duration>k__BackingField: 8

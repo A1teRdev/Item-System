@@ -1427,7 +1427,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 78ffda7cb11b15347a96089a63cc39fd, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: ItemsSystem.Demo::DevordStudio.ItemsSystem.Demo.HotbarView
+  m_EditorClassIdentifier: ItemsSystem.Demo::Altr.ItemsSystem.Demo.HotbarView
   _slots:
   - {fileID: 1839882209}
   - {fileID: 2017662245}
@@ -1874,7 +1874,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: bd52c6b6726ea954095eac7914ead2dd, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: ItemsSystem.Demo::DevordStudio.ItemsSystem.Demo.DebugItemSpawnPanel
+  m_EditorClassIdentifier: ItemsSystem.Demo::Altr.ItemsSystem.Demo.DebugItemSpawnPanel
   _root: {fileID: 1998096448}
   _buttonPrefab: {fileID: 7136849205103343425, guid: 58a11d0668ab817438b511eb9ad75cfe, type: 3}
   _buttonsContainer: {fileID: 462769737}
@@ -2055,7 +2055,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 69ef721f9b6a87742bf19a9ddf6e944b, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: ItemsSystem.Demo::DevordStudio.ItemsSystem.Demo.FirstPersonController
+  m_EditorClassIdentifier: ItemsSystem.Demo::Altr.ItemsSystem.Demo.FirstPersonController
   _cameraRoot: {fileID: 904069024}
   _moveSpeed: 5
   _gravity: -20
@@ -2115,7 +2115,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 94f366a2b3e600f4f8d924497fa281c6, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: ItemsSystem.Demo::DevordStudio.ItemsSystem.Demo.PlayerItemInteractor
+  m_EditorClassIdentifier: ItemsSystem.Demo::Altr.ItemsSystem.Demo.PlayerItemInteractor
   _viewPoint: {fileID: 39600494}
   _pickUpDistance: 3
   _pickUpMask:
@@ -2134,7 +2134,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 3a5802f00b156b249aceea6ead411cf3, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: ItemsSystem.Runtime::DevordStudio.ItemsSystem.HeldItemsController
+  m_EditorClassIdentifier: ItemsSystem.Runtime::Altr.ItemsSystem.HeldItemsController
   _itemsRoot: {fileID: 1170792961}
 --- !u!114 &654608149
 MonoBehaviour:
@@ -2147,7 +2147,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 689bc9fb17e2e4a429a827cea456cca9, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: ItemsSystem.Demo::DevordStudio.ItemsSystem.Demo.PlayerSpeedBoost
+  m_EditorClassIdentifier: ItemsSystem.Demo::Altr.ItemsSystem.Demo.PlayerSpeedBoost
 --- !u!1 &673177544
 GameObject:
   m_ObjectHideFlags: 0
@@ -2759,7 +2759,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: e326d5cfca3196c429973952128c8743, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: ItemsSystem.Demo::DevordStudio.ItemsSystem.Demo.HotbarSlotView
+  m_EditorClassIdentifier: ItemsSystem.Demo::Altr.ItemsSystem.Demo.HotbarSlotView
   _slotId: 2
   _icon: {fileID: 463867085}
   _count: {fileID: 2033323682}
@@ -2891,7 +2891,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: e326d5cfca3196c429973952128c8743, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: ItemsSystem.Demo::DevordStudio.ItemsSystem.Demo.HotbarSlotView
+  m_EditorClassIdentifier: ItemsSystem.Demo::Altr.ItemsSystem.Demo.HotbarSlotView
   _slotId: 3
   _icon: {fileID: 1176521994}
   _count: {fileID: 1943900084}
@@ -3514,7 +3514,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: d62781ba6c48ac34c98f62663941a995, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: ItemsSystem.Demo::DevordStudio.ItemsSystem.Demo.HoldProgressView
+  m_EditorClassIdentifier: ItemsSystem.Demo::Altr.ItemsSystem.Demo.HoldProgressView
   _progressSlider: {fileID: 1412587766}
 --- !u!114 &1412587766
 MonoBehaviour:
@@ -5013,7 +5013,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: e326d5cfca3196c429973952128c8743, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: ItemsSystem.Demo::DevordStudio.ItemsSystem.Demo.HotbarSlotView
+  m_EditorClassIdentifier: ItemsSystem.Demo::Altr.ItemsSystem.Demo.HotbarSlotView
   _slotId: 0
   _icon: {fileID: 313335068}
   _count: {fileID: 1802382622}
@@ -5614,7 +5614,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: e326d5cfca3196c429973952128c8743, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: ItemsSystem.Demo::DevordStudio.ItemsSystem.Demo.HotbarSlotView
+  m_EditorClassIdentifier: ItemsSystem.Demo::Altr.ItemsSystem.Demo.HotbarSlotView
   _slotId: 1
   _icon: {fileID: 141785536}
   _count: {fileID: 333402245}
@@ -5846,7 +5846,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 22a330a13e7dac6469ed6c6b1d887e90, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: ItemsSystem.Demo::DevordStudio.ItemsSystem.Demo.DemoEntryPoint
+  m_EditorClassIdentifier: ItemsSystem.Demo::Altr.ItemsSystem.Demo.DemoEntryPoint
   _itemsDatabase: {fileID: 11400000, guid: c30ed07c097237e4d9880ac6f440e68b, type: 2}
   _slotsCount: 5
   _player: {fileID: 654608144}
@@ -5922,7 +5922,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: e326d5cfca3196c429973952128c8743, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: ItemsSystem.Demo::DevordStudio.ItemsSystem.Demo.HotbarSlotView
+  m_EditorClassIdentifier: ItemsSystem.Demo::Altr.ItemsSystem.Demo.HotbarSlotView
   _slotId: 4
   _icon: {fileID: 18998386}
   _count: {fileID: 1828622443}

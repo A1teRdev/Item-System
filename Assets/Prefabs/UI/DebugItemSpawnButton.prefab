@@ -155,7 +155,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: a8852f5fef51a5c4dbabac29be9d0411, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: ItemsSystem.Demo::DevordStudio.ItemsSystem.Demo.DebugItemSpawnButton
+  m_EditorClassIdentifier: ItemsSystem.Demo::Altr.ItemsSystem.Demo.DebugItemSpawnButton
   _button: {fileID: 8288611356764597860}
   _icon: {fileID: 1964542986935180116}
   _label: {fileID: 840315055976304105}

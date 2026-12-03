@@ -134,7 +134,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 0cd4da740e41b1441bc1efb78e3b0018, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: ItemsSystem.Runtime::DevordStudio.ItemsSystem.HeldItem
+  m_EditorClassIdentifier: ItemsSystem.Runtime::Altr.ItemsSystem.HeldItem
   _model: {fileID: 3638755443539266722}
   _interactionModules: []
   _attackModules: []

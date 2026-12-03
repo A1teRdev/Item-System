@@ -11,7 +11,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: ecffd053fcf245240b145c3cdd9bc208, type: 3}
   m_Name: EnergyDrink
-  m_EditorClassIdentifier: ItemsSystem.Runtime::DevordStudio.ItemsSystem.ItemConfig
+  m_EditorClassIdentifier: ItemsSystem.Runtime::Altr.ItemsSystem.ItemConfig
   <Id>k__BackingField: 86041a8a-a0c8-49bf-b75d-45fa34b23889
   <Info>k__BackingField:
     <Name>k__BackingField: Energy Drink
